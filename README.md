@@ -42,3 +42,5 @@ open index.html
 **📝 Notes**
 - This is purely a design mockup — not a full app.
 - I normally use React for production work, but this project shows what I can do with just HTML/CSS.
+
+* This is a test line of code.
